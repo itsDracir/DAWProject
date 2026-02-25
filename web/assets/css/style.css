@@ -1,0 +1,348 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0b0b0e;
+  color: #e9e9f4;
+  margin: 0;
+  padding: 0;
+  text-align: justify;
+  line-height: 1.6;
+
+}
+
+
+
+header {
+    background: linear-gradient(90deg, #5b2fc0, #7d49ff);
+    color: white;
+    padding: 1.8rem 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+header p {
+    margin-top: 0.5rem;
+    color: #e5d4ff;
+    margin-bottom: 1.5rem; 
+}
+
+header nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0; 
+    background: rgba(0, 0, 0, 0.2); 
+    padding: 10px 20px;
+    border-radius: 50px; 
+}
+
+header nav a, 
+header nav .user-profile-display {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0 15px; 
+    border-right: 1px solid rgba(255,255,255,0.3); 
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+header nav > :last-child {
+    border-right: none;
+}
+
+header nav a:hover {
+    color: #e5d4ff;
+    text-shadow: 0 0 5px rgba(255,255,255,0.5);
+}
+
+.user-profile-display {
+    background: transparent; 
+    border: none;
+}
+
+.user-profile-display span {
+    color: #4CAF50; 
+}
+
+.user-mini-thumb {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #4CAF50;
+}
+
+#theme-toggle {
+    margin-top: 1.5rem;
+    cursor: pointer;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    background-color: white;
+    color: #5b2fc0;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+#theme-toggle:hover {
+    transform: scale(1.05);
+}
+
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1.2rem;
+}
+
+h2 {
+  color: #a88bff;
+  border-bottom: 2px solid #7d49ff;
+  display: inline-block;
+  padding-bottom: 4px;
+  margin-bottom: 1rem;
+}
+
+.cards {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.card {
+  background-color: #15151b;
+  border: 2px solid #7d49ff;
+  border-radius: 10px;
+  padding: 1rem;
+  font-size: 2rem;
+  text-align: center;
+  width: 70px;
+  box-shadow: 0 0 12px rgba(125,73,255,0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(125,73,255,0.6);
+}
+
+.heart, .diamond { color: #ff4d88; }
+.spade, .club { color: #e9e9f4; }
+
+article {
+  background-color: #121218;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+article h3 {
+  text-align: justify;
+  color: #c6b3ff;
+  margin-top: 0;
+}
+footer {
+  background-color: #111;
+  text-align: center;
+  padding: 1rem;
+  color: #b8a9ff;
+  border-top: 1px solid #2c2c3d;
+  font-size: 0.9rem;
+}
+
+#suggestion {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid #2c2c3d;
+}
+
+/* --- Light Mode Overrides --- make modifications to the existing HTML or appearance (CSS) using JS and the DOM API */
+/* When body has class="light-mode", we invert colors */
+body.light-mode {
+  background-color: #f4f4f9 !important; /* !important forces the browser to see this */
+  color: #111 !important;
+}
+
+body.light-mode .card {
+  background-color: #ffffff;
+  color: #000;
+  border-color: #aaa;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+body.light-mode article {
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+body.light-mode form {
+  background-color: #fff;
+  border-color: #ccc;
+}
+
+body.light-mode input, 
+body.light-mode textarea {
+  background-color: #f0f0f0;
+  color: #000;
+  border: 1px solid #999;
+}
+
+body.light-mode h2, 
+body.light-mode h3, 
+body.light-mode strong {
+  color: #5b2fc0;
+}
+
+.noscript-overlay {
+  position: fixed;       
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85); 
+  z-index: 99999;       
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  text-align: center;
+  backdrop-filter: blur(5px); 
+}
+
+.noscript-content {
+  background: #2c2c2c;  
+  color: #ffffff;        
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5); 
+  max-width: 400px;
+  width: 90%;            
+  font-family: sans-serif;
+  border: 2px solid #5b2fc0; 
+}
+
+.noscript-content h2 {
+  margin-top: 0;
+  color: #ff6b6b;   
+  margin-bottom: 1rem;
+}
+
+.noscript-content p {
+  margin-bottom: 0;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+
+#cart {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#cart h2 {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 10px;
+}
+
+#cart table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background-color: rgba(255, 255, 255, 0.05); 
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#cart th {
+    text-align: left;
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-bottom: 2px solid #555;
+    color: #fff;
+}
+
+#cart td {
+    padding: 15px;
+    border-bottom: 1px solid #333;
+    vertical-align: middle;
+}
+
+#cart tr:last-child td {
+    border-bottom: none;
+}
+
+.cart-thumb {
+    width: 80px;
+    height: auto;
+    border-radius: 4px;
+    display: block;
+}
+
+.qty-input {
+    width: 60px;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #555;
+    background-color: #222;
+    color: white;
+    text-align: center;
+}
+
+.cart-actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.btn-remove {
+    background: #e53935;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn-remove:hover {
+    background: #c62828;
+}
+
+.btn-continue {
+    padding: 10px 20px;
+    color: #ccc;
+    text-decoration: none;
+    border: 1px solid #555;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-continue:hover {
+    color: white;
+    border-color: white;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.cart-note {
+    margin-top: 15px;
+    color: #888;
+    font-size: 0.9em;
+    font-style: italic;
+}
